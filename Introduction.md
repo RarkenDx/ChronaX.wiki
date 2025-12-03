@@ -33,9 +33,10 @@ In a digital world where **authenticity is everything**, traditional notarizatio
 
 ### ✅ Production Proven
 
+**Check**: https://sepolia.etherscan.io/tx/0x0808485841f0780957b3a6fee71fbadb532c73ca7ac5d309a23e0d330b48145b/advanced#eventlog
+
 🛠️ **Core contract**: ``0x098f3e7b10a2352facde0a90b7c2ec8db07c0de4``
 
-📊 82+ successful anchors
 
 ⏰ ***Timestamp precision**: 1764767988 (UTC verified)
 
