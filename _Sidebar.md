@@ -1,14 +1,16 @@
 ## ⚙️ ChronaX Quick Navigation
 
+## Pages
+
 - [Home](#chronax-)
-- [Introduction](#-introduction)
-- [Technical Architecture](#-technical-architecture)
-- [Multi-Chain Anchoring](#-multi-chain-anchoring)
-- [Security Model](#-security-model)
-- [API Specification](#-api-specification)
-- [Use Cases](#-use-cases)
-- [Roadmap](#-roadmap)
-- [Team & Disclaimer](#-team--disclaimer)
+- [1. Introduction](#-introduction)
+- [2. Technical architecture](#2-technical-architecture)
+- [3. Multi-Chain Anchoring](#3-multi-chain-anchoring)
+- [4. Security model](#4-security-model)
+- [5. Api specification](#5-api-specification)
+- [6. Use cases](#6-use-cases)
+- [7. Roadmap](#7-roadmap)
+- [8. Team & Disclaimer](#8-team--disclaimer)
 - [GitHub Repository](https://github.com/RarkenDx/ChronaX)
 
 ---
